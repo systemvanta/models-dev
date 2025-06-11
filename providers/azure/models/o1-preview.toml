@@ -1,0 +1,14 @@
+name = "o1-preview"
+attachment = false
+reasoning = true
+temperature = false
+
+[cost]
+input = 16.50
+output = 66.00
+inputCached = 8.25
+outputCached = 0.00
+
+[limit]
+context = 128_000
+output = 32_768

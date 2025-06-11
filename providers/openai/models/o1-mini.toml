@@ -1,12 +1,12 @@
 name = "o1-mini"
 attachment = false
 reasoning = true
-temperature = true
+temperature = false
 
 [cost]
-input = 3.00
-output = 12.00
-inputCached = 0.00
+input = 1.10
+output = 4.40
+inputCached = 0.55
 outputCached = 0.00
 
 [limit]

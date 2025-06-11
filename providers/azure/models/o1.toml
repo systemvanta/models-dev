@@ -1,0 +1,14 @@
+name = "o1"
+attachment = false
+reasoning = true
+temperature = false
+
+[cost]
+input = 15.00
+output = 60.00
+inputCached = 7.50
+outputCached = 0.00
+
+[limit]
+context = 200_000
+output = 100_000
