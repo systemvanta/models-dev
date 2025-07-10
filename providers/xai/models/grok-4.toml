@@ -15,8 +15,8 @@ cache_read = 0.75
 cache_write = 15.00
 
 [limit]
-context = 128_000
-output = 16_384 # uncertain, based on grok 3
+context = 256_000
+output = 256_000
 
 [modalities]
 input = ["text"]
