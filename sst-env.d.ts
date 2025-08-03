@@ -6,10 +6,13 @@
 import "sst"
 declare module "sst" {
   export interface Resource {
-    "MyWorker": {
-      "type": "sst.cloudflare.StaticSite"
-      "url": string
-    }
+  }
+}
+// cloudflare 
+import * as cloudflare from "@cloudflare/workers-types";
+declare module "sst" {
+  export interface Resource {
+    "Server": cloudflare.Service
   }
 }
 
