@@ -9,8 +9,8 @@ tool_call = true
 open_weights = true
 
 [limit]
-context = 131_000
-output = 131_000
+context = 262_144
+output = 262_144
 
 [modalities]
 input = ["text"]
