@@ -1,0 +1,21 @@
+name = "Qwen 3 Next 80b"
+attachment = false
+reasoning = false
+tool_call = true
+temperature = true
+knowledge = "2025-07"
+release_date = "2025-07-27"
+last_updated = "2025-07-27"
+open_weights = true
+
+[cost]
+input = 0.35
+output = 1.9
+
+[limit]
+context = 262_144
+output = 8_192
+
+[modalities]
+input = ["text"]
+output = ["text"]
