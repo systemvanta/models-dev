@@ -1,4 +1,5 @@
 name = "Qwen3.6 27B"
+attachment = false
 reasoning = false
 
 [extends]
@@ -9,9 +10,9 @@ input = 1.10
 output = 3.30
 
 [limit]
-context = 262_144
-output = 262_144
+context = 202_000
+output = 32_768
 
 [modalities]
-input = ["text", "image", "video"]
+input = ["text"]
 output = ["text"]
