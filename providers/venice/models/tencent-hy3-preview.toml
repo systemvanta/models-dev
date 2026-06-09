@@ -1,0 +1,23 @@
+name = "Hy3 Preview"
+family = "hy3"
+attachment = false
+reasoning = true
+tool_call = true
+structured_output = true
+temperature = true
+release_date = "2026-06-08"
+last_updated = "2026-06-09"
+open_weights = true
+
+[cost]
+input = 0.063
+output = 0.21
+cache_read = 0.021
+
+[limit]
+context = 256_000
+output = 32_768
+
+[modalities]
+input = ["text"]
+output = ["text"]
