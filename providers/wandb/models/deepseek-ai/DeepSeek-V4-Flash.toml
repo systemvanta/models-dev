@@ -1,0 +1,23 @@
+name = "DeepSeek V4 Flash"
+family = "deepseek"
+release_date = "2026-04-24"
+last_updated = "2026-06-11"
+attachment = false
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+open_weights = true
+
+[cost]
+input = 0.14
+output = 0.28
+cache_read = 0.07
+
+[limit]
+context = 1_048_576
+output = 1_048_576
+
+[modalities]
+input = ["text"]
+output = ["text"]
