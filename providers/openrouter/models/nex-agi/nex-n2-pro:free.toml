@@ -6,7 +6,7 @@ attachment = true
 reasoning = true
 temperature = true
 tool_call = true
-structured_output = true
+structured_output = false
 open_weights = true
 reasoning_options = []
 
@@ -16,7 +16,7 @@ output = 0
 
 [limit]
 context = 262_144
-output = 262_144
+output = 256_000
 
 [modalities]
 input = ["text", "image"]
