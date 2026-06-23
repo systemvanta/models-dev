@@ -1,7 +1,7 @@
 name = "Kimi K2.7 Code"
 family = "kimi"
 release_date = "2026-06-12"
-last_updated = "2026-06-19"
+last_updated = "2026-06-23"
 attachment = true
 reasoning = true
 structured_output = true
@@ -19,5 +19,5 @@ context = 262_144
 output = 262_144
 
 [modalities]
-input = ["text", "image"]
+input = ["text"]
 output = ["text"]
